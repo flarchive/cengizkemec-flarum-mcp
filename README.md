@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of cengizkemec/flarum-mcp.** Not for installation: use [Packagist](https://packagist.org/packages/cengizkemec/flarum-mcp) or the [upstream repository](https://github.com/cengizkemec/flarum-mcp).
 
-**0** versions archived · Latest: [`v1.1.0`](https://github.com/flarchive/cengizkemec-flarum-mcp/tree/archive/v1.1.0) · License: `MIT` · Flarum: `^2.1.0`
+**1** versions archived · Latest: [`v1.1.0`](https://github.com/flarchive/cengizkemec-flarum-mcp/tree/archive/v1.1.0) · License: `MIT` · Flarum: `^2.1.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.1.0` | 2026-12-22 | `^2.1.0` | [Browse](https://github.com/flarchive/cengizkemec-flarum-mcp/tree/archive/v1.1.0) |
 
 Catalog entry: [packages/cengizkemec-flarum-mcp.json](https://github.com/flarchive/archive-index/blob/main/packages/cengizkemec-flarum-mcp.json)
 
